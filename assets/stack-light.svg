@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="170" viewBox="0 0 760 170">
-<rect width="760" height="170" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+
 <text x="24" y="38" fill="#1f2328" style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:700">🧰 Tech Stack</text>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.20s" dur="0.4s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" values="0,24;0,-6;0,0" keyTimes="0;0.7;1" begin="0.20s" dur="0.5s" fill="freeze"/>
