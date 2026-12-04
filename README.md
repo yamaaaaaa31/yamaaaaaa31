@@ -1,8 +1,16 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="760" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-light.svg" width="760" alt="Hi, I'm Yuuuuu" />
+</picture>
 
-<img src="./assets/stack.svg" width="760" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img src="./assets/stack-light.svg" width="760" alt="Tech Stack" />
+</picture>
 
 </div>
 
@@ -15,10 +23,22 @@
 
 #### 🌱 Contributions
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="760" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="760" alt="3D contributions" />
+</picture>
 
-<img src="./assets/github-snake-dark.svg" width="760" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
+  <img src="./assets/github-snake.svg" width="760" alt="Contribution snake" />
+</picture>
 
-<img src="https://streak-stats.demolab.com?user=yamaaaaaa31&theme=tokyonight&hide_border=true" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yamaaaaaa31&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=yamaaaaaa31&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=yamaaaaaa31&hide_border=true" alt="Streak" />
+</picture>
 
 </div>
